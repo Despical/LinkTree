@@ -234,6 +234,9 @@ h1 .accent {
 .featured:hover {
   background: #e0ff84;
 }
+.featured + .featured {
+  margin-top: 12px;
+}
 .featured-top {
   display: flex;
   align-items: center;
@@ -1152,6 +1155,20 @@ h1:focus {
 }
 .arrow-disc {
   border-color: #9b84d8;
+}
+.featured-mint {
+  background: #a7f3d0;
+  color: #0d3326;
+}
+.featured-mint:hover {
+  background: #93eac2;
+}
+.featured-mint p {
+  color: #1f5441;
+}
+.featured-mint .featured-label,
+.featured-mint .arrow-disc {
+  border-color: #52bd93;
 }
 #intro-title {
   color: #f3d86b;

@@ -169,8 +169,33 @@ function App() {
                   <span>Hibernate / JPA</span>
                   <span>REST APIs</span>
                   <span>JWT</span>
+                  <span>OAuth 2.0</span>
+                  <span>TOTP / 2FA</span>
+                  <span>WebSocket</span>
                   <span>OpenAPI / Swagger</span>
                   <span>SMTP / IMAP</span>
+                </div>
+              </div>
+              <div className="stack-group">
+                <h3>Java Libraries</h3>
+                <div className="tech-tags">
+                  <span>Lombok</span>
+                  <span>MapStruct</span>
+                  <span>Apache PDFBox</span>
+                  <span>Bucket4j</span>
+                  <span>ShedLock</span>
+                  <span>Bouncy Castle</span>
+                  <span>ZXing</span>
+                  <span>jsoup</span>
+                </div>
+              </div>
+              <div className="stack-group">
+                <h3>Minecraft</h3>
+                <div className="tech-tags">
+                  <span>Paper / Bukkit API</span>
+                  <span>ACF</span>
+                  <span>Netty</span>
+                  <span>bStats</span>
                 </div>
               </div>
               <div className="stack-group">
@@ -179,6 +204,8 @@ function App() {
                   <span>Thymeleaf</span>
                   <span>Tailwind CSS</span>
                   <span>Vite</span>
+                  <span>PDF.js</span>
+                  <span>Astro</span>
                 </div>
               </div>
               <div className="stack-group">
@@ -188,6 +215,8 @@ function App() {
                   <span>PostgreSQL</span>
                   <span>Redis</span>
                   <span>Flyway</span>
+                  <span>HikariCP</span>
+                  <span>Caffeine</span>
                 </div>
               </div>
               <div className="stack-group">
@@ -198,6 +227,7 @@ function App() {
                   <span>Nginx</span>
                   <span>Git</span>
                   <span>GitHub Actions</span>
+                  <span>ClamAV</span>
                   <span>Mail Server Administration</span>
                   <span>SPF / DKIM / DMARC</span>
                 </div>
@@ -207,6 +237,7 @@ function App() {
                 <div className="tech-tags">
                   <span>Prometheus</span>
                   <span>Grafana</span>
+                  <span>Micrometer</span>
                 </div>
               </div>
               <div className="stack-group">
@@ -217,6 +248,8 @@ function App() {
                   <span>JUnit</span>
                   <span>Mockito</span>
                   <span>Cucumber</span>
+                  <span>Vitest</span>
+                  <span>MockBukkit</span>
                   <span>Postman</span>
                 </div>
               </div>
@@ -238,6 +271,40 @@ function App() {
               <div className="section-heading">
                 <h2 id="projects-title">Some of the things I've built</h2>
               </div>
+              <a
+                className="featured featured-mint"
+                href="https://pdf.despical.dev/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div className="featured-top">
+                  <span className="brand-icon">
+                    <img
+                      className="site-icon"
+                      src="icons/securepdf.svg"
+                      width="32"
+                      height="32"
+                      alt=""
+                    />
+                  </span>
+                  <span className="featured-label">Featured project</span>
+                </div>
+                <div className="featured-bottom">
+                  <div>
+                    <h3>SecurePDF</h3>
+                    <p>
+                      Open any PDF without the malware. Scripts, hidden
+                      attachments, and booby-trapped actions are stripped out, and
+                      the rebuilt file opens right in your browser.
+                    </p>
+                  </div>
+                  <span className="arrow-disc">
+                    <svg className="icon" aria-hidden="true">
+                      <use href="#arrow" />
+                    </svg>
+                  </span>
+                </div>
+              </a>
               <a
                 className="featured"
                 href="https://mail.despical.dev/"
