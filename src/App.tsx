@@ -190,22 +190,13 @@ function App() {
                 </div>
               </div>
               <div className="stack-group">
-                <h3>Minecraft</h3>
-                <div className="tech-tags">
-                  <span>Paper / Bukkit API</span>
-                  <span>ACF</span>
-                  <span>Netty</span>
-                  <span>bStats</span>
-                </div>
-              </div>
-              <div className="stack-group">
                 <h3>Web &amp; UI</h3>
                 <div className="tech-tags">
                   <span>Thymeleaf</span>
                   <span>Tailwind CSS</span>
+                  <span>Astro / Starlight</span>
                   <span>Vite</span>
                   <span>PDF.js</span>
-                  <span>Astro</span>
                 </div>
               </div>
               <div className="stack-group">
@@ -249,7 +240,6 @@ function App() {
                   <span>Mockito</span>
                   <span>Cucumber</span>
                   <span>Vitest</span>
-                  <span>MockBukkit</span>
                   <span>Postman</span>
                 </div>
               </div>
@@ -262,6 +252,15 @@ function App() {
                   <span>Django</span>
                   <span>Kotlin</span>
                   <span>C# / .NET</span>
+                </div>
+              </div>
+              <div className="stack-group">
+                <h3>Minecraft</h3>
+                <div className="tech-tags">
+                  <span>Bukkit / Spigot / Paper API</span>
+                  <span>Netty</span>
+                  <span>ACF</span>
+                  <span>bStats</span>
                 </div>
               </div>
             </section>

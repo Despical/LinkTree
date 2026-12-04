@@ -1141,34 +1141,34 @@ h1:focus {
   font-weight: 400;
 }
 .featured {
-  background: #c4b5fd;
-  color: #281b46;
+  background: #2a2346;
+  color: #eeeafb;
 }
 .featured:hover {
-  background: #b8a5f6;
+  background: #322a54;
 }
 .featured p {
-  color: #463365;
+  color: #bcb2da;
 }
 .featured-label {
-  border-color: #9b84d8;
+  border-color: #5a4d8a;
 }
 .arrow-disc {
-  border-color: #9b84d8;
+  border-color: #5a4d8a;
 }
 .featured-mint {
-  background: #a7f3d0;
-  color: #0d3326;
+  background: #17372d;
+  color: #e6f4ec;
 }
 .featured-mint:hover {
-  background: #93eac2;
+  background: #1b4136;
 }
 .featured-mint p {
-  color: #1f5441;
+  color: #a9ccbc;
 }
 .featured-mint .featured-label,
 .featured-mint .arrow-disc {
-  border-color: #52bd93;
+  border-color: #3d6e5b;
 }
 #intro-title {
   color: #f3d86b;
