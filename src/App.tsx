@@ -114,10 +114,11 @@ function App() {
               </p>
             </div>
             <p className="intro-copy">
-              Hey there! I build web applications and backend services with Java
-              and Spring. I enjoy working across APIs, databases, and the
-              interfaces that bring them together. I also create open-source
-              libraries, Minecraft plugins, and game mods.
+              I’m Berke Akçen, known online as <strong>Despical</strong>. I build
+              Java and Spring applications like SecurePDF and Dispatch. I also
+              publish open-source libraries, Minecraft plugins, and tools like{' '}
+              <a href="https://frameui.despical.dev/">FrameUI Studio</a> for
+              designing loading screens.
             </p>
             <div className="intro-line" aria-hidden="true"></div>
             <div className="small-links">
@@ -432,7 +433,7 @@ function App() {
                     alt=""
                   />
                   <div>
-                    <span className="resource-name">Documentation</span>
+                    <span className="resource-name">Despical Docs</span>
                     <span className="resource-sub">
                       Setup guides, configuration examples, and practical
                       references for my plugins, tools, and frameworks. Start
@@ -483,7 +484,7 @@ function App() {
                     alt=""
                   />
                   <div>
-                    <span className="resource-name">JavaDoc</span>
+                    <span className="resource-name">Despical Javadocs</span>
                     <span className="resource-sub">
                       Generated API references for my open-source projects.
                       Explore classes, methods, and implementation details when
