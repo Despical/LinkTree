@@ -16,17 +16,21 @@
       window.parent.postMessage('disabled', site);
       return;
     }
-    if (started || !paths.includes(event.data)) return;
+    // Legacy clients sent the bare path only after an explicit opt-in.
+    const legacy = typeof event.data === 'string';
+    const path = legacy ? event.data : event.data?.path;
+    if (started || !paths.includes(path)) return;
+    const storage = legacy || event.data.cookies === true ? 'granted' : 'denied';
     started = true;
     // Some automatic GA events read the current document instead of the
     // config overrides. Mirror only the allowlisted path inside this frame.
-    const page = site + event.data;
-    history.replaceState(null, '', event.data);
-    document.title = 'SecurePDF ' + event.data;
+    const page = site + path;
+    history.replaceState(null, '', path);
+    document.title = 'SecurePDF ' + path;
     window.dataLayer = [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag('consent', 'default', {
-      analytics_storage: 'granted', ad_storage: 'denied',
+      analytics_storage: storage, ad_storage: 'denied',
       ad_user_data: 'denied', ad_personalization: 'denied'
     });
     gtag('js', new Date());
