@@ -274,7 +274,7 @@ function App() {
               <div className="project-pair">
                 <a
                   className="project-card"
-                  href="https://www.gamecookers.com/"
+                  href="https://gamecookers.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -292,7 +292,7 @@ function App() {
                   </div>
                   <h3>Game Cookers</h3>
                   <p>Explore Keep It Rolling, the mobile game we’re building at Game Cookers. Meet the characters and try a run in your browser.</p>
-                  <span className="project-domain">www.gamecookers.com</span>
+                  <span className="project-domain">gamecookers.com</span>
                 </a>
                 <a
                   className="project-card"
