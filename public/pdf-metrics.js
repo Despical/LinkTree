@@ -18,6 +18,11 @@
     }
     if (started || !paths.includes(event.data)) return;
     started = true;
+    // Some automatic GA events read the current document instead of the
+    // config overrides. Mirror only the allowlisted path inside this frame.
+    const page = site + event.data;
+    history.replaceState(null, '', event.data);
+    document.title = 'SecurePDF ' + event.data;
     window.dataLayer = [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag('consent', 'default', {
@@ -25,9 +30,10 @@
       ad_user_data: 'denied', ad_personalization: 'denied'
     });
     gtag('js', new Date());
+    gtag('set', {page_location: page, page_title: document.title, page_referrer: ''});
     gtag('config', id, {
       cookie_domain: 'none', cookie_prefix: 'spdf', cookie_flags: 'SameSite=Lax;Secure',
-      page_location: site + event.data, page_title: 'SecurePDF ' + event.data,
+      page_location: page, page_title: document.title,
       page_referrer: '', allow_google_signals: false, allow_ad_personalization_signals: false
     });
     const tag = document.createElement('script');
