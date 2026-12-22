@@ -143,6 +143,9 @@ h1 .accent {
   max-width: 340px;
   margin: 0;
 }
+.intro-copy + .intro-copy {
+  margin-top: 0.75em;
+}
 .intro-copy a {
   text-decoration: underline;
   text-underline-offset: 0.16em;

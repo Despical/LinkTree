@@ -116,7 +116,10 @@ function App() {
             <p className="intro-copy">
               I’m Berke Akçen, known online as <strong>Despical</strong>. I’m a
               fourth-year computer engineering student graduating in spring
-              2027. I design and build complex backend systems with Java and
+              2027.
+            </p>
+            <p className="intro-copy">
+              I design and build complex backend systems with Java and
               Spring Boot. I also make Minecraft plugins, game mods, and mobile
               games, and I publish open-source libraries and tools.
             </p>
