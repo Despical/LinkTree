@@ -294,7 +294,7 @@ function App() {
                     </svg>
                   </div>
                   <h3>Game Cookers</h3>
-                  <p>Explore Keep It Rolling, the mobile game we’re building at Game Cookers. Meet the characters and try a run in your browser.</p>
+                  <p>Meet the characters of Keep It Rolling, the Android game we’re building at Game Cookers.</p>
                   <span className="project-domain">gamecookers.com</span>
                 </a>
                 <a
