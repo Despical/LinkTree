@@ -225,74 +225,6 @@ h1 .accent {
   font: 400 12px var(--display);
   color: #85877b;
 }
-.featured {
-  display: block;
-  border-radius: 20px;
-  background: var(--acid);
-  color: #20251a;
-  padding: 25px 26px;
-  position: relative;
-  overflow: hidden;
-  transition: background 0.2s;
-}
-.featured:hover {
-  background: #e0ff84;
-}
-.featured + .featured {
-  margin-top: 12px;
-}
-.featured-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 30px;
-}
-.featured-label {
-  font-size: 12px;
-  border: 1px solid #849e3b;
-  border-radius: 100px;
-  padding: 4px 10px;
-}
-.featured .brand-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 13px;
-  background: #20251a;
-  color: var(--acid);
-  display: grid;
-  place-items: center;
-}
-.featured-bottom {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 20px;
-}
-.featured h3 {
-  font: 500 32px/1.2 var(--display);
-  letter-spacing: -1.3px;
-  margin: 0 0 6px;
-}
-.featured p {
-  margin: 0;
-  font-size: 14px;
-  color: #3e4a2a;
-  max-width: 350px;
-}
-.arrow-disc {
-  border: 1px solid #97b44b;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  flex: none;
-}
-.arrow-disc .icon {
-  width: 20px;
-  height: 20px;
-}
 .resource-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -590,12 +522,6 @@ h1 .accent {
   .intro-footer {
     display: none;
   }
-  .featured {
-    padding: 23px;
-  }
-  .featured-top {
-    margin-bottom: 26px;
-  }
   .resource-grid {
     gap: 8px;
   }
@@ -692,24 +618,6 @@ h1 .accent {
 }
 .patreon-logo {
   filter: invert(1);
-}
-.featured .brand-icon {
-  background: transparent;
-  width: 44px;
-  height: 44px;
-}
-.featured .site-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-}
-.featured p {
-  font-size: 15px;
-  line-height: 1.65;
-  max-width: none;
-}
-.featured-bottom {
-  gap: 22px;
 }
 .project-pair {
   display: grid;
@@ -920,12 +828,6 @@ h1 .accent {
     width: 15px;
     height: 15px;
   }
-  .featured-bottom {
-    gap: 15px;
-  }
-  .featured p {
-    font-size: 14px;
-  }
   .support-link {
     font-size: 13px;
   }
@@ -957,22 +859,6 @@ h1 .accent {
   }
   .profile-name {
     font-size: 16px;
-  }
-  .featured-bottom {
-    display: block;
-  }
-  .featured .arrow-disc {
-    position: absolute;
-    right: 24px;
-    top: 25px;
-    width: 36px;
-    height: 36px;
-  }
-  .featured-label {
-    margin-right: 48px;
-  }
-  .featured h3 {
-    font-size: 30px;
   }
   .stack-caption {
     display: none;
@@ -1073,7 +959,7 @@ h1 {
     margin-top: 34px;
   }
 }
-/* Personal identity, Dispatch colors, and small interactions. */
+/* Personal identity and small interactions. */
 .topbar {
   height: 110px;
 }
@@ -1143,36 +1029,6 @@ h1:focus {
 .intro-copy {
   color: var(--muted);
   font-weight: 400;
-}
-.featured {
-  background: #2a2346;
-  color: #eeeafb;
-}
-.featured:hover {
-  background: #322a54;
-}
-.featured p {
-  color: #bcb2da;
-}
-.featured-label {
-  border-color: #5a4d8a;
-}
-.arrow-disc {
-  border-color: #5a4d8a;
-}
-.featured-mint {
-  background: #17372d;
-  color: #e6f4ec;
-}
-.featured-mint:hover {
-  background: #1b4136;
-}
-.featured-mint p {
-  color: #a9ccbc;
-}
-.featured-mint .featured-label,
-.featured-mint .arrow-disc {
-  border-color: #3d6e5b;
 }
 #intro-title {
   color: #f3d86b;

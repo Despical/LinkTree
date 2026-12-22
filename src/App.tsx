@@ -114,11 +114,11 @@ function App() {
               </p>
             </div>
             <p className="intro-copy">
-              I’m Berke Akçen, known online as <strong>Despical</strong>. I build
-              Java and Spring applications like SecurePDF and Dispatch. I also
-              publish open-source libraries, Minecraft plugins, and tools like{' '}
-              <a href="https://frameui.despical.dev/">FrameUI Studio</a> for
-              designing loading screens.
+              I’m Berke Akçen, known online as <strong>Despical</strong>. I’m a
+              fourth-year computer engineering student graduating in spring
+              2027. I design and build complex backend systems with Java and
+              Spring Boot. I also make Minecraft plugins, game mods, and mobile
+              games, and I publish open-source libraries and tools.
             </p>
             <div className="intro-line" aria-hidden="true"></div>
             <div className="small-links">
@@ -271,14 +271,36 @@ function App() {
               <div className="section-heading">
                 <h2 id="projects-title">Some of the things I've built</h2>
               </div>
-              <a
-                className="featured featured-mint"
-                href="https://pdf.despical.dev/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div className="featured-top">
-                  <span className="brand-icon">
+              <div className="project-pair">
+                <a
+                  className="project-card"
+                  href="https://www.gamecookers.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="project-top">
+                    <img
+                      className="site-icon"
+                      src="icons/gamecookers.png"
+                      width="32"
+                      height="32"
+                      alt=""
+                    />
+                    <svg className="icon" aria-hidden="true">
+                      <use href="#arrow" />
+                    </svg>
+                  </div>
+                  <h3>Game Cookers</h3>
+                  <p>Explore Keep It Rolling, the mobile game we’re building at Game Cookers. Meet the characters and try a run in your browser.</p>
+                  <span className="project-domain">www.gamecookers.com</span>
+                </a>
+                <a
+                  className="project-card"
+                  href="https://pdf.despical.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="project-top">
                     <img
                       className="site-icon"
                       src="icons/securepdf.svg"
@@ -286,33 +308,23 @@ function App() {
                       height="32"
                       alt=""
                     />
-                  </span>
-                  <span className="featured-label">Featured project</span>
-                </div>
-                <div className="featured-bottom">
-                  <div>
-                    <h3>SecurePDF</h3>
-                    <p>
-                      Open any PDF without the malware. Scripts, hidden
-                      attachments, and booby-trapped actions are stripped out, and
-                      the rebuilt file opens right in your browser.
-                    </p>
-                  </div>
-                  <span className="arrow-disc">
                     <svg className="icon" aria-hidden="true">
                       <use href="#arrow" />
                     </svg>
-                  </span>
-                </div>
-              </a>
-              <a
-                className="featured"
-                href="https://mail.despical.dev/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <div className="featured-top">
-                  <span className="brand-icon">
+                  </div>
+                  <h3>SecurePDF</h3>
+                  <p>Remove scripts, embedded files, and automatic actions from a PDF, then preview the rebuilt document in your browser.</p>
+                  <span className="project-domain">pdf.despical.dev</span>
+                </a>
+              </div>
+              <div className="project-pair">
+                <a
+                  className="project-card"
+                  href="https://mail.despical.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="project-top">
                     <img
                       className="site-icon"
                       src="icons/dispatch.svg"
@@ -320,25 +332,37 @@ function App() {
                       height="32"
                       alt=""
                     />
-                  </span>
-                  <span className="featured-label">Featured project</span>
-                </div>
-                <div className="featured-bottom">
-                  <div>
-                    <h3>Dispatch</h3>
-                    <p>
-                      A focused workspace for your email accounts. Read, reply,
-                      search, and organize messages across the providers you
-                      already use, all from one inbox.
-                    </p>
-                  </div>
-                  <span className="arrow-disc">
                     <svg className="icon" aria-hidden="true">
                       <use href="#arrow" />
                     </svg>
-                  </span>
-                </div>
-              </a>
+                  </div>
+                  <h3>Dispatch</h3>
+                  <p>Read, search, and reply to messages from multiple email accounts in one inbox.</p>
+                  <span className="project-domain">mail.despical.dev</span>
+                </a>
+                <a
+                  className="project-card"
+                  href="https://frameui.despical.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div className="project-top">
+                    <img
+                      className="site-icon"
+                      src="icons/frameui.svg"
+                      width="32"
+                      height="32"
+                      alt=""
+                    />
+                    <svg className="icon" aria-hidden="true">
+                      <use href="#arrow" />
+                    </svg>
+                  </div>
+                  <h3>FrameUI Studio</h3>
+                  <p>Design and preview custom Minecraft loading screens in your browser.</p>
+                  <span className="project-domain">frameui.despical.dev</span>
+                </a>
+              </div>
               <div className="project-pair">
                 <a
                   className="project-card"
