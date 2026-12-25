@@ -524,31 +524,6 @@ function App() {
                 </a>
               </div>
             </section>
-            <section className="link-section" aria-labelledby="guides-title">
-              <div className="section-heading">
-                <h2 id="guides-title">Project guides</h2>
-              </div>
-              <ul className="project-guides">
-                <li>
-                  <strong>Setting up a Minecraft server?</strong> Pick a plugin in the{" "}
-                  <a href="https://hub.despical.dev/plugins">plugin catalog</a>, then follow the{" "}
-                  <a href="https://docs.despical.dev/advanced-parkour/getting-started/">Advanced Parkour setup guide</a>{" "}
-                  or <a href="https://docs.despical.dev/frameui-studio/">design a loading screen with FrameUI Studio</a>.
-                </li>
-                <li>
-                  <strong>Writing a plugin?</strong> Add{" "}
-                  <a href="https://libs.despical.dev/#command-framework">Command Framework to Maven or Gradle</a>,{" "}
-                  <a href="https://docs.despical.dev/command-framework/getting-started/">register your first command</a>{" "}
-                  and check the{" "}
-                  <a href="https://javadoc.despical.dev/command-framework/dev.despical.commandframework/dev/despical/commandframework/CommandArguments.html">CommandArguments API</a>.
-                </li>
-                <li>
-                  <strong>Before opening an attachment</strong>, see{" "}
-                  <a href="https://mail.despical.dev/security">how Dispatch protects your inbox</a>{" "}
-                  and <a href="https://pdf.despical.dev/security">what SecurePDF removes from a PDF</a>.
-                </li>
-              </ul>
-            </section>
             <section className="link-section" aria-labelledby="profiles-title">
               <div className="section-heading">
                 <h2 id="profiles-title">Find me around</h2>
